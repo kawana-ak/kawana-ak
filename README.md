@@ -1,16 +1,45 @@
 ## Hi there 👋
 
-<!--
-**kawana-ak/kawana-ak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+情報系大学生です。  
+CanSat開発を通して、Raspberry Piや各種センサを用いた組み込みシステム開発を学習しています。
 
-Here are some ideas to get you started:
+- Python
+- Java
+- Linux
+- 画像認識
+- LiDAR
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+などを中心に勉強しています。
+
+## Interests
+- 組み込みシステム
+- ロボット制御
+- 画像認識
+- センサ制御
+- 宇宙工学 / CanSat
+- LLM　/ AI
+
+## Skills
+### Languages
+- Python
+- Java
+
+### Tools / Technologies
+- Raspberry Pi
+- Git / GitHub
+- Linux
+- OpenCV
+
+## Current Projects
+- CanSat制御プログラム開発
+- Raspberry Piを用いたセンサ制御
+- 犬猫判別AIの作成
+
+## Learning Now
+- OpenCVによる画像認識
+- LiDARを用いた周辺環境把握
+- Git / GitHub運用
+
+## Goals
+ソフトウェアとハードウェアの両方を扱えるエンジニアを目指しています。
